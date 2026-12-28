@@ -18,7 +18,7 @@
       "category": "أدوات",
       "color": "#1e88e5",
       "description": "متصفح خفيف بتبويبات وحظر إعلانات ووضع خاص.",
-      "downloadUrl": "",
+      "downloadUrl": "https://github.com/monamifarid6/n-apps/releases/download/browser-v1.1/N_browser-1.1.apk",
       "featured": false,
       "glyph": "◎",
       "id": "browser",
@@ -99,5 +99,5 @@
       "versionName": "1.2"
     }
   ],
-  "version": 1
+  "version": 2
 }
