@@ -32,7 +32,7 @@
       "category": "أدوات",
       "color": "#fb8c00",
       "description": "قراءة وتحويل ملفات PDF وWord بلا إنترنت.",
-      "downloadUrl": "",
+      "downloadUrl": "https://github.com/monamifarid6/n-apps/releases/download/mustanadati-v1.2/N_mustanadati-1.2.apk",
       "featured": false,
       "glyph": "▤",
       "id": "mustanadati",
@@ -99,5 +99,5 @@
       "versionName": "1.2"
     }
   ],
-  "version": 2
+  "version": 3
 }
